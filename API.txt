@@ -1,2 +1,5 @@
 login
 payment
+gpay
+again GPAY
+am master
